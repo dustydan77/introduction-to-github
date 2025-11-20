@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Old-Time Computer Museum Pledge Form</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="ex9css.css">
+</head>
+
+<body>
+
+  <h1>Old-Time Computer Museum – Pledge Form</h1>
+
+  <form action="#" method="post">
+    <!-- post learned from javascript course -->
+
+
+    <fieldset>
+      <legend>Contact Information</legend>
+
+      <label>Name:
+        <input type="text" name="name" required>
+      </label>
+
+      <label>Street Address:
+        <input type="text" name="address" required>
+      </label>
+
+      <label>City:
+        <input type="text" name="city" required>
+      </label>
+
+      <label>State:
+        <input type="text" name="state" maxlength="2" required>
+      </label>
+
+      <label>ZIP:
+        <input type="text" name="zip" required>
+      </label>
+
+      <label>Telephone:
+        <input type="tel" name="phone">
+      </label>
+
+      <label>Email:
+        <input type="email" name="email" required>
+      </label>
+
+      <label>Date of Pledge:
+        <input type="date" name="pledge_date">
+      </label>
+
+    </fieldset>
+
+    <fieldset>
+      <legend>Giving Level</legend>
+
+      <label><input type="radio" name="giving" value="student" required> Student ($20)</label>
+      <label><input type="radio" name="giving" value="individual"> Individual ($45)</label>
+      <label><input type="radio" name="giving" value="family"> Family ($60)</label>
+      <label><input type="radio" name="giving" value="patron"> Patron ($250)</label>
+      <label><input type="radio" name="giving" value="benefactor"> Benefactor ($750)</label>
+    </fieldset>
+
+    <fieldset>
+      <legend>Dedication (Optional)</legend>
+
+      <label><input type="radio" name="dedication" value="honor"> In honor of</label>
+      <label><input type="radio" name="dedication" value="memory"> In memory of</label>
+      <label><input type="radio" name="dedication" value="none" checked> No dedication</label>
+
+      <label>Honoree Name:
+        <input type="text" name="honoree">
+      </label>
+    </fieldset>
+
+    <fieldset>
+      <legend>Comments (Optional)</legend>
+      <label>
+        <textarea name="comments" rows="4"></textarea>
+      </label>
+    </fieldset>
+
+    <input type="submit" value="Submit Pledge">
+    <input type="reset" value="Clear Form">
+    <a href="index.html" class="home-button">Return to Dustin Daniel homepage</a>
+  </form>
+
+</body>
+</html>

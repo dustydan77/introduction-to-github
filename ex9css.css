@@ -1,0 +1,88 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #0a0f0a;         /* dark green/black background */
+  color: #e0e0e0;              /* light gray text */
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  color: #e0e0e0;
+}
+
+form {
+  background: #111a11;         /* slightly lighter dark background */
+  padding: 15px;
+  border: 1px solid #2a2f2a;
+  max-width: 600px;
+  margin: 0 auto;
+  border-radius: 6px;
+}
+
+fieldset {
+  margin-bottom: 15px;
+  padding: 10px;
+  border: 1px solid #2a2f2a;
+}
+
+legend {
+  padding: 0 6px;
+  color: #8affc1;              /* greenish accent */
+  font-weight: bold;
+}
+
+label {
+  display: block;
+  margin-bottom: 10px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="date"],
+textarea {
+  width: 100%;
+  padding: 6px;
+  margin-top: 4px;
+  border: 1px solid #3a403a;
+  border-radius: 3px;
+  background: #0f150f;
+  color: #e0e0e0;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="tel"]:focus,
+input[type="date"]:focus,
+textarea:focus {
+  border-color: #00cc66;       /* bright green focus border */
+  outline: none;
+}
+
+input[type="submit"],
+input[type="reset"] {
+  padding: 8px 15px;
+  margin-right: 10px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+input[type="submit"] {
+  background: #00cc66;
+  color: black;
+}
+
+input[type="reset"] {
+  background: #444;
+  color: white;
+}
+
+input[type="submit"]:hover {
+  background: #11dd77;
+}
+
+input[type="reset"]:hover {
+  background: #555;
+}
